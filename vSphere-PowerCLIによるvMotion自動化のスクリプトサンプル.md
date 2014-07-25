@@ -5,6 +5,7 @@
 3. 次のホスト名を$hostsアレイから読み出す
 4. 全ホスト繰り返したら、最初に戻る
 
+https://github.com/minepicco/minepicco/blob/master/VM_auto_vMotionn_vc.ps1
 
 <pre>
 Connect-VIServer -Server ＜vCenterのIP＞ -User ＜ユーザー名＞ -Password ＜パスワード＞
