@@ -123,5 +123,4 @@ SCREEN_LOGDIR=/opt/stack/logs
 #enable_service q-lbaas
 #enable_service q-fwaas
 #enable_service q-vpn
-
-
+</pre>
