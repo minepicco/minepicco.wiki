@@ -103,13 +103,3 @@ plumgrid@pg-edge01:~$ /etc/udev/rules.d/70-persistent-net.rules
 <pre>
 $ sudo /etc/init.d/networking restart
 </pre>
-
-
-
-(補足・・・インストールが不要なパッケージ)
-<pre>
-$ sudo apt-get install autotools-dev
-$ sudo apt-get install scim libscim-dev
-$ sudo apt-get install fakeroot build-essential crash kexec-tools makedumpfile kernel-wedge
-$ sudo apt-get install kernel-package
-</pre>
