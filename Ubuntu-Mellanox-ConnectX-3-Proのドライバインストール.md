@@ -41,6 +41,7 @@ $ sudo -H bash
 </pre>
 
 [既存のethNとの入れ替え設定]
+
 1. /etc/udev/rules.d/70-persistent-net.rulesをviで開く
 
 <pre>
@@ -99,6 +100,7 @@ SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{address}=="00:02:c9:b5:bf:e
 SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{address}=="00:02:c9:b5:bf:e1", ATTR{dev_id}=="0x1", ATTR{type}=="1", KERNEL=="eth*", NAME="eth4"
 plumgrid@pg-edge01:~$ /etc/udev/rules.d/70-persistent-net.rules
 </pre>
+
 3. ネットワークのリスタート
 <pre>
 $ sudo /etc/init.d/networking restart
