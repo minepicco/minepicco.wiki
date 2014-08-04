@@ -124,3 +124,13 @@ SCREEN_LOGDIR=/opt/stack/logs
 #enable_service q-fwaas
 #enable_service q-vpn
 </pre>
+
+<h5>devstackのインストール(最初にControllerで実行。完了後にComputeで実行)</h5>
+<pre>
+./stack.sh
+</pre>
+
+<h5>devstackのアンインストール</h5>
+<pre>
+./unstack.sh
+</pre>
