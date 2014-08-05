@@ -5,6 +5,10 @@
 ### LifeCycle VMの準備
 1. Ubuntu 12.04.2 LVMのインストール<br/>
    追加でインストールするコンポーネントはOpenSSHのみ。
-1. apt-get update実行<BR/>
+1. hostsファイルの編集<br/>
+   `$ sudo vi /etc/hosts`
+   `<LVM_IP>        347-lvm.domain.com   347-lvm
+   127.0.1.1           347-lvm`
+1. apacheのインストール<BR/>
    `$ sudo apt-get update`
 
