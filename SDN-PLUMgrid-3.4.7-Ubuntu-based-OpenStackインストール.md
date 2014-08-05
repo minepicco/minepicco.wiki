@@ -7,8 +7,10 @@
    追加でインストールするコンポーネントはOpenSSHのみ。
 1. hostsファイルの編集<br/>
    `$ sudo vi /etc/hosts`
-   `<LVM_IP>        347-lvm.domain.com   347-lvm
-   127.0.1.1           347-lvm`
+<pre>
+   <LVM_IP>        347-lvm.domain.com   347-lvm
+   127.0.1.1           347-lvm
+</pre>
 1. apacheのインストール<BR/>
    `$ sudo apt-get update`
 
