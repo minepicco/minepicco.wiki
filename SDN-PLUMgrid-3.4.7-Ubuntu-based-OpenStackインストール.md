@@ -8,7 +8,7 @@
 1. hostsファイルの編集<br/>
    `$ sudo vi /etc/hosts`
 <pre>
-<LVM_IP>        347-lvm.domain.com   347-lvm
+＜LVMのIPアドレス＞        347-lvm.domain.com   347-lvm
 127.0.1.1           347-lvm
 </pre>
 1. apacheのインストール<BR/>
