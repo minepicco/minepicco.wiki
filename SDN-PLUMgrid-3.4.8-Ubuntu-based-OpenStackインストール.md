@@ -285,8 +285,8 @@ $ puppet apply site.pp
 </pre>
 puppetがエラーなく終了したら、次の順で1台ずつインストールを完了させる。
 <pre>
-1. DirectorN (複数ある場合は、すべてのDirectorのインストールを最初に行う)
-2. Controllerのインストール
-3. EdgeNのインストール (複数ある場合は、すべてのEdgeのインストールを行う)
-4. GatewayNのインストール (複数ある場合は、すべてのGatewayのインストールを行う)
+ 1) DirectorN (複数ある場合は、すべてのDirectorのインストールを最初に行う)
+ 2) Controllerのインストール
+ 3) EdgeNのインストール (複数ある場合は、すべてのEdgeのインストールを行う)
+ 4) GatewayNのインストール (複数ある場合は、すべてのGatewayのインストールを行う)
 </pre>
