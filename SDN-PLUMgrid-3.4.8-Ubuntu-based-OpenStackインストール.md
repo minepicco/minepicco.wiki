@@ -283,6 +283,9 @@ $ sudo /usr/bin/apt-get -q -y -o DPkg::Options::=--force-confold install dnsmasq
 $ puppet apply site.pp
 (デバッグオプション: d Verboseオプション: v)
 </pre>
+
+[補足]
+
 puppetがエラーなく終了したら、次の順で1台ずつインストールを完了させる。
 <pre>
  1) DirectorN (複数ある場合は、すべてのDirectorのインストールを最初に行う)
