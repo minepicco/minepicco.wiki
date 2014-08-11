@@ -21,6 +21,8 @@ PXEブートをやり直したい時など、一度Cobblerサーバー側の設�
  $ chmod a+rx /etc/puppet/manifests/reset_node.sh
  $ cd /etc/puppet/manifests
  $ ./reset_node.sh controller01
+ $ ./reset_node.sh controller02
+ $ ./reset_node.sh controller03
  $ ./reset_node.sh pg-director01
  $ ./reset_node.sh pg-edge01
  $ ./reset_node.sh pg0-edge02
