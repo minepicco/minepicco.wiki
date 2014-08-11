@@ -290,3 +290,9 @@ puppetがエラーなく終了したら、次の順で1台ずつインストー�
  3) EdgeNのインストール (複数ある場合は、すべてのEdgeのインストールを行う)
  4) GatewayNのインストール (複数ある場合は、すべてのGatewayのインストールを行う)
 </pre>
+インストール進捗の確認方法(各端末にて)
+<pre>
+$ tail -f /var/log/syslog | grep puppet-agent
+</pre>
+"Finished catalog run in XXXX seconds" が出力されたら、インストール完了です。<br/>
+Directorについては、すべてのDirectorでpuppet-agentの処理がかんりょうしてから次に進んでください。
