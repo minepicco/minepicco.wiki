@@ -27,6 +27,25 @@ PXEブートをやり直したい時など、一度Cobblerサーバー側の設�
  $ ./reset_node.sh pg-gateway01
 </pre>
 
+### LVMパッケージの削除
+
+autoremoveの実行
+<pre>
+$ apt-get autoremove
+</pre>
+PLUMgridパッケージのアンインストール
+<pre>
+$ apt-get purge plumgrid-repo
+$ apt-get purge plumgrid-puppet
+</pre>
+cobblerのアンインストール
+<pre>
+$ apt-get purge cobbler
+$ apt-get autoremove
+$ rm –rf /var/lib/cobbler
+$ rm –rf /etc/cobbler
+</pre>
+
 ### Dellサーバー系(Broadcom系チップ利用)でのComputeのインストール
 
 初回起動時は以下のファームフェアが無いため、ネットワークに接続できない
