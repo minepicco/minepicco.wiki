@@ -2,7 +2,7 @@
 
 `例: plumgrid-repo_3.4.8-20140726.144200_amd64.deb`
 
-### LifeCycle VM (LVM)の準備
+### Lifecycle VM (LVM)の準備
 1. Ubuntu 12.04.2 LVMのインストール<br/>
    追加でインストールするコンポーネントはOpenSSHのみ。
 1. hostsファイルの編集<br/>
