@@ -51,7 +51,9 @@ $ mv /etc/puppet/modules/plumgrid-lvm/manifests/* /etc/puppet/manifests/
 $ cd /etc/puppet/manifests/
 $ vi site.pp
 </pre>
+
 1. 次の例に沿ってsite.ppを作成する (#■■ がついた行を環境に合わせて変更。今回は任意変更項目は省略。)
+
 <pre>
 ########### PLUMgrid Platform Configuration ###############
 #
@@ -267,6 +269,7 @@ $dhcp_service   = "dnsmasq"
 import 'plumgrid-lvm/cobbler-node'
 import 'plumgrid-lvm/core'
 </pre>
+
 1. apt-get updateの実行
 <pre>
 $ apt-get update
