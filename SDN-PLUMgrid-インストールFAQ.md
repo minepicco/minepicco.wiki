@@ -50,11 +50,11 @@ $ rm –rf /etc/cobbler
 
 ### Dellサーバー系(Broadcom系チップ利用)でのComputeのインストール
 
-初回起動時は以下のファームフェアが無いため、ネットワークに接続できない
+UbuntuベースのComputeインストールを行う場合、初回起動時は以下のファームフェアが無いため、ネットワークに接続できない
 <pre>
 /lib/firmware/3.10.25/bnx2/bnx2-mips-09-6.2.1b.fw
 </pre>
-bnx2-mips-09-6.2.1b.fwを入れる必要があるが、一時的にはbnx2-mips-09-6.2.1a.fwでの代用も可能。
+bnx2-mips-09-6.2.1b.fwを入れる必要があるが、bnx2-mips-09-6.2.1a.fwでの代用も可能。
 <pre>
 $ sudo cp /lib/firmware/3.10.25/bnx2/bnx2-mips-09-6.2.1a.fw /lib/firmware/3.10.25/bnx2/bnx2-mips-09-6.2.1b.fw
 </pre>
