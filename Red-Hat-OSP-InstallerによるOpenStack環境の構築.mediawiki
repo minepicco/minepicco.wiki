@@ -1,3 +1,6 @@
+
+
+
 ==■ サブスクリプション登録==
 
 https://access.redhat.com/home
@@ -279,3 +282,4 @@ Foremanホスト上でControllerインストール中にErrorが出ます。
  $ puppet agent -vtd  (dはdebug。出力が多くなるため、vtだけでも可。)
 
 再起動時にキックされるので、再起動でも可。
+
