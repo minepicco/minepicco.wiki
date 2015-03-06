@@ -1,0 +1,15 @@
+2015/3/6
+
+どうも昨日からOSP Installerで環境をデプロイすると、最終的に各マシンにプロビジョニングされるOSが7.1になって、カーネルもアップデートされてしまう。
+(7.1だとPLUMgridが動かせない。。)
+
+そこで、kick startファイルにを追加する。
+
+
+ 対象ファイル: Kickstart RHEL default
+
+ # update all the base packages from the updates repository
+ echo 7.0 > /etc/yum/vars/releasever  # <--これを追加 (144行目)
+ yum -t -y -e 0 update
+
+これにて一件落着。。
