@@ -1,0 +1,31 @@
+Computeの再起動などで停止した複数のインスタンスを起動するスクリプトの例です。
+
+今回は同時起動ではなく、順次の起動にしてみています。
+
+前提条件: /root/keystonerc_noharaのような認証用ファイルを作っていること
+
+ export OS_USERNAME=admin
+ export OS_TENANT_NAME=nohara
+ export OS_PASSWORD=test
+ export OS_AUTH_URL=http://192.168.0.10:35357/v2.0/
+ export PS1='[\u@\h \W(openstack_nohara)]\$ '
+
+スクリプトの例
+
+ #!/bin/bash
+ source /root/keystonerc_nohara
+ while :
+ do
+    uuid=`nova list | grep "SHUTOFF" | cut -b 2-38 | sed -n -e 1p`
+    if [ "$uuid" != "" ]; then
+       echo $uuid' is detected as SHUTOFF'
+       nova start $uuid
+       sleep 3
+       echo $uuid' is started'
+    else
+       echo 'Completed (no more instances to start)'
+       exit
+    fi
+ done
+
+外部パラメータと連携するか、上記を書き換えることで、起動中をシャットダウンしたり削除するスクリプトにも応用可能。
