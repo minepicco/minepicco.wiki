@@ -19,7 +19,6 @@ paralell-sshはリモート操作用マシンにインストールする
 
 - iperf (iperf.sh)
 
- #!/bin/sh
  . /home/plumgrid/tgt
  
  #!/bin/sh
@@ -29,16 +28,15 @@ paralell-sshはリモート操作用マシンにインストールする
 
 -apache bench (ab.sh)
 
- #!/bin/sh
  . /home/plumgrid/tgt
  
+ #!/bin/sh
  ab -c 100 -n 100 http://$tgt/$1
 
 解説: $tgtに対して変数で指定したファイルのリクエストを送信する
 
 - netperf (netperf.sh)
 
- #!/bin/sh
  . /home/plumgrid/tgt
  
  #!/bin/sh
