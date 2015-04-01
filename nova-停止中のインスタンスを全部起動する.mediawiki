@@ -29,3 +29,37 @@ Computeの再起動などで停止した複数のインスタンスを起動す�
  done
 
 外部パラメータと連携するか、上記を書き換えることで、起動中をシャットダウンしたり削除するスクリプトにも応用可能。
+
+なお、上はいちいちnova listで情報取得しているため、時間がかかる。
+
+タイムラグにより一致しないインスタンスが出る可能性はあるが、効率的には以下のスクリプトのように一度ファイルに書き出す方法もある。
+
+ #!/bin/bash
+ 
+ #########Error Check Start########## 
+ if [ "$2" = "" ]; then
+   echo "Error--too few parameters. Second parameter is needed."
+   echo "Usage: ./all_start_instances.sh <STATE(ACTIVE|SHUTOFF)> <Action(start|stop|reboot)>"
+   exit
+ fi
+ if [ "$1" = "" ]; then
+   echo "Error--too few parameters. First parameter is needed."
+   echo "Usage: ./all_start_instances.sh <STATE(ACTIVE|SHUTOFF)> <Action(start|stop|reboot)>"
+   exit
+ fi
+ #########Error Check End########## 
+ 
+ source /root/keystonerc_nohara-m  # <--Define auth source file
+ nova list | grep $1 | cut -b 2-38 > tmp_nova-list-export.txt  #<--Export target UUID to tmp file
+ lns=`cat tmp_nova-list-export.txt | grep -c '-'`  #<--Count target UUID in tmp file
+ i=1
+ echo $lns' Instances are detected'
+ 
+ while [ $i -le $lns ]
+ do
+    lns2=$i'p'
+    uuid=`cat tmp_nova-list-export.txt | sed -n -e $lns2`
+    echo $2' '$uuid
+    nova $2 $uuid
+    i=`expr $i + 1`
+ done
