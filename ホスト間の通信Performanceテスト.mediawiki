@@ -72,6 +72,16 @@ host-b(受信側VM一覧)
  1.1.1.18
  1.1.1.16
 
+※ ホスト別のインスタンスのIPアドレスを取得する方法
+
+ホスト別のインスタンスは、nova listの--hostオプションを利用すると取得できる
+
+ nova list --host edge01.domain.com
+
+アウトプットからアクティブなインスタンスのIPアドレスだけを取り出す場合は、prepとデリミタオフションで絞り込む
+
+ nova list --host edge01.domain.com | grep "ACTIVE" | cut -d "|" -f 7 | cut -d "=" -f 2 | cut -d "," -f 1
+
 
 <h4>受信側の準備:</h4>
 
