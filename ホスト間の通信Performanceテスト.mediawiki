@@ -12,7 +12,7 @@ paralell-sshはリモート操作用マシンにインストールする
 
 1. ターゲットを指定するファイル(ファイル名: /home/plumgrid/tgt)
 
- #!/bin/bash
+ #!/bin/sh
  tgt=1.1.1.3
 
 2. テスト用スクリプト (rsyncなどで全体に展開)
@@ -22,6 +22,7 @@ paralell-sshはリモート操作用マシンにインストールする
  #!/bin/sh
  . /home/plumgrid/tgt
  
+ #!/bin/sh
  iperf -c $tgt -i 1 -t $1
 
 解説: $tgtに対して変数で指定した秒数パケットを送信する
@@ -40,6 +41,7 @@ paralell-sshはリモート操作用マシンにインストールする
  #!/bin/sh
  . /home/plumgrid/tgt
  
+ #!/bin/sh
  netperf -H $tgt -c -C -l $1
 
 解説: $tgtに対して変数で指定した秒数パケットを送信する
