@@ -49,7 +49,7 @@ Computeの再起動などで停止した複数のインスタンスを起動す�
  fi
  #########Error Check End########## 
  
- source /root/keystonerc_nohara-m  # <--Define auth source file
+ source /root/keystonerc_nohara  # <--Define auth source file
  nova list | grep $1 | cut -b 2-38 > tmp_nova-list-export.txt  #<--Export target UUID to tmp file
  lns=`cat tmp_nova-list-export.txt | grep -c '-'`  #<--Count target UUID in tmp file
  i=1
